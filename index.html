@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CodeCrush - Courses</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container">
+        <h1>CodeCrush</h1>
+        <nav>
+          <a href="#courses">Courses</a>
+          <a href="#about">About</a>
+          <a href="#contact">Contact</a>
+          <a href="#auth">Login</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container">
+      <section id="hero" class="hero">
+        <div>
+          <h2>Code better, faster.</h2>
+          <p>Beginner-friendly programming courses inspired by CodeWithHarry style.</p>
+          <a class="btn" href="#courses">Browse Courses</a>
+        </div>
+        <img src="https://dummyimage.com/480x280/0e7490/ffffff&text=CodeCrush" alt="hero" />
+      </section>
+
+      <section id="courses">
+        <h3>Popular Courses</h3>
+        <div id="course-list" class="cards"></div>
+      </section>
+
+      <section id="about">
+        <h3>About</h3>
+        <p>
+          CodeCrush is a minimal PHP + MySQL demo site you can run on XAMPP.
+          It lists courses from a MySQL database and lets students send an enquiry.
+        </p>
+      </section>
+
+      <section id="testimonials">
+        <h3>Testimonials</h3>
+        <div class="cards">
+          <div class="card"><p>“I landed my first internship thanks to CodeCrush courses.” — Aisha</p></div>
+          <div class="card"><p>“Simple explanations that just click.” — Ravi</p></div>
+        </div>
+      </section>
+
+      <section id="resources">
+        <h3>Resources</h3>
+        <div class="cards">
+          <a class="card" href="#" aria-label="Cheatsheets"><h4>Cheatsheets</h4><p>Handy references for quick revision.</p></a>
+          <a class="card" href="#" aria-label="Project Ideas"><h4>Project Ideas</h4><p>Build confidence with mini-projects.</p></a>
+        </div>
+      </section>
+
+      <section id="auth">
+        <h3>Account</h3>
+        <div id="auth-state" class="card" style="display:none"></div>
+        <div id="auth-forms" class="card">
+          <div class="tabs">
+            <button id="tab-login" class="tab active" type="button">Login</button>
+            <button id="tab-signup" class="tab" type="button">Sign Up</button>
+          </div>
+          <form id="login-form" class="form" autocomplete="on">
+            <div class="row">
+              <label for="login-email">Email</label>
+              <input id="login-email" name="email" type="email" required />
+            </div>
+            <div class="row">
+              <label for="login-password">Password</label>
+              <input id="login-password" name="password" type="password" required />
+            </div>
+            <button class="btn" type="submit">Login</button>
+            <p id="login-status" class="status" aria-live="polite"></p>
+          </form>
+          <form id="signup-form" class="form" style="display:none" autocomplete="on">
+            <div class="row">
+              <label for="signup-name">Name</label>
+              <input id="signup-name" name="name" type="text" required />
+            </div>
+            <div class="row">
+              <label for="signup-email">Email</label>
+              <input id="signup-email" name="email" type="email" required />
+            </div>
+            <div class="row">
+              <label for="signup-password">Password</label>
+              <input id="signup-password" name="password" type="password" required />
+            </div>
+            <button class="btn" type="submit">Create Account</button>
+            <p id="signup-status" class="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </section>
+
+      <section id="contact">
+        <h3>Enquiry</h3>
+        <form id="enquiry-form" class="card">
+          <div class="row">
+            <label for="name">Your name</label>
+            <input id="name" name="name" type="text" placeholder="Jane Doe" required />
+          </div>
+          <div class="row">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" placeholder="jane@example.com" required />
+          </div>
+          <div class="row">
+            <label for="course_id">Course</label>
+            <select id="course_id" name="course_id" required>
+              <option value="">Select a course</option>
+            </select>
+          </div>
+          <div class="row">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="4" placeholder="I want to learn..." required></textarea>
+          </div>
+          <button class="btn" type="submit">Send Enquiry</button>
+          <p id="enquiry-status" class="status" aria-live="polite"></p>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>© <span id="year"></span> CodeCrush</p>
+      </div>
+    </footer>
+
+    <script src="./script.js"></script>
+  </body>
+  </html>
+
+
